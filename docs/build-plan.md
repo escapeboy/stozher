@@ -39,4 +39,4 @@ Both artifacts ARE the interview/LinkedIn/consulting asset; the repos are their 
 
 ## IP note
 
-All in PRICEX LTD. Before any employment/consulting use: decide per component what stays Apache/MIT (already open parts), what remains proprietary, what is licensable. Clarified up front it's leverage; unclarified it's the reason their lawyer says no.
+All in KarlovoTech Ltd. Before any employment/consulting use: decide per component what stays Apache/MIT (already open parts), what remains proprietary, what is licensable. Clarified up front it's leverage; unclarified it's the reason their lawyer says no.

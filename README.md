@@ -278,6 +278,6 @@ you need one — changing the root set requires two, because self-grant is forbi
 
 ## License
 
-Apache-2.0. Copyright 2026 PRICEX LTD. See `LICENSE` and `NOTICE`.
+Apache-2.0. Copyright 2026 KarlovoTech Ltd. See `LICENSE` and `NOTICE`.
 
 Cryptography is inherited, not invented: Ed25519, SLIP-0010, RFC 8785 JCS + SHA-256.
