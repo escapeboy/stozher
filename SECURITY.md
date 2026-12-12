@@ -173,7 +173,7 @@ that starts from a map is worth more than one that starts from a README.
 Please report privately rather than opening a public issue:
 
 - GitHub **Security Advisories** on this repository (preferred): *Security → Report a vulnerability*
-- Or contact PRICEX LTD directly.
+- Or contact KarlovoTech Ltd. directly.
 
 Please include what you did, what you expected, and what happened. A proof of concept is welcome but
 not required — a precise description of the property you believe is violated is enough to start.
